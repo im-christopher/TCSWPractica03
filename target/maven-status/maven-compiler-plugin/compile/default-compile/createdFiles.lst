@@ -1,0 +1,7 @@
+org/uv/tcswpractica03/TCSWPractica03.class
+org/uv/tcswpractica03/InputsDatos.class
+org/uv/tcswpractica03/Empleados.class
+org/uv/tcswpractica03/IDAOGeneral.class
+org/uv/tcswpractica03/Menu.class
+org/uv/tcswpractica03/DAOEmpleado.class
+org/uv/tcswpractica03/HibernateUtils.class
